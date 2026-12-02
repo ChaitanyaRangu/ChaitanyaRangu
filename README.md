@@ -1,6 +1,6 @@
 # Hi, I'm Chaitanya 👋
 
-**AI / Software Engineer** based in London. I build practical LLM and full-stack products: retrieval-augmented generation, voice and browser tooling, and the APIs behind them.
+**AI / Software Engineer** based in London. I build practical LLM-powered and full-stack products: real-time voice, browser extensions, interactive ML explainers, and the APIs behind them.
 
 ## What I work with
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
